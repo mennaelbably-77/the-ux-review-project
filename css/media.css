@@ -1,0 +1,267 @@
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .nav-bar .container {
+    width: 90%;
+    margin: 0 auto;
+  }
+  .header .all-header {
+    padding: 40px;
+    gap: 60px;
+  }
+
+  .header .all-header .header-content h1 {
+    font-size: 72px;
+  }
+  .header-content .parag {
+    font-size: 26px;
+    padding: 5px 10px;
+  }
+
+  .header .header-content .buttons {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .buttons button {
+    padding: 25px 35px;
+  }
+  .header .buttons .butt1,
+  .header .buttons .butt2 {
+    font-size: 26px;
+  }
+
+  .header-image {
+    width: 90%;
+    height: 400px;
+  }
+
+  .header .header-image img {
+    height: 350px;
+    width: 100%;
+  }
+  .header-image .feature {
+    padding: 10px 20px;
+    font-size: 18px;
+  }
+
+  /* Articles */
+  .art-title h2 {
+    font-size: 46px;
+  }
+  .art-title .post {
+    display: block;
+  }
+  .card-content .card-info {
+    flex-direction: row;
+    width: 50%;
+  }
+
+  /* Authors */
+  .authors .authors-cards {
+    padding: 40px 20px;
+  }
+  .author-card .author-cont span {
+    font-size: 18px;
+  }
+  .author-card .author-cont p {
+    font-size: 18px;
+  }
+
+  /* Join */
+  .join-sec {
+    padding: 40px 20px;
+  }
+  .right-sec p {
+    font-size: 20px;
+  }
+  .join-card p {
+    font-size: 20px;
+  }
+  .join-card .card-foot .person-info p {
+    font-size: 16px;
+  }
+  .join-tit p::after {
+    width: 10%;
+    position: absolute;
+    top: 80%;
+    left: 45%;
+  }
+  /* Footer */
+  .footer {
+    padding: 60px 40px;
+  }
+  .footer .foot-box {
+    flex-direction: row;
+  }
+  .box1 {
+    width: 100%;
+  }
+  .box2 {
+    flex: 1;
+  }
+  .box3 {
+    flex: 2;
+  }
+  .box3 input {
+    border: 2px solid white;
+  }
+  .footer-foot {
+    text-align: center;
+  }
+  .footer-foot .left-p ul {
+    gap: 20px;
+  }
+}
+/* Large devices (desktops, 1024px and up) */
+@media (min-width: 1024px) {
+  /* Header */
+  .header .all-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    gap: 80px;
+  }
+  .header .all-header .header-content .trend {
+    font-size: 16px;
+  }
+
+  .header .header-content {
+    flex: 1.5;
+  }
+  .header-content .parag {
+    padding: 2px 5px;
+  }
+
+  .header-image {
+    flex: 1;
+    height: 400px;
+  }
+
+  .header .header-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    rotate: 4deg;
+  }
+
+  .articles .all-art {
+    flex-direction: row;
+  }
+
+  .articles .right-part {
+    flex: 2;
+  }
+
+  .articles .allcards .card {
+    flex-direction: row;
+  }
+
+  .articles .allcards .card .image {
+    flex: 1;
+  }
+
+  .articles .allcards .card .card-content {
+    flex: 2;
+    gap: 2px;
+  }
+  .card-content .card-info {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    flex: 1;
+  }
+  .articles .sidebar {
+    flex: 1;
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .card1 .line {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+  /* ========authors========= */
+  .authors .authors-cards {
+    flex-direction: row;
+    width: 100%;
+    padding-inline: 10px;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .authors-cards .author-card {
+    width: 49%;
+    /* flex-direction: row; */
+  }
+
+  /* ======join===== */
+  .join-sec .box {
+    flex-direction: row;
+  }
+
+  .join-butt button {
+    align-self: flex-end;
+  }
+
+  /*======footer====*/
+  .footer .foot-box {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    align-items: baseline;
+    gap: 30px;
+  }
+
+  .box1,
+  .box3 {
+    flex: 2;
+  }
+
+  .box2 {
+    flex: 1;
+  }
+
+  .box2 h4 {
+    padding-left: 45px;
+  }
+  .footer-foot {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* X-Large devices (1280px and up) */
+@media (min-width: 1280px) {
+  .nav-bar .menue-toggle {
+    display: none;
+  }
+
+  .bar-menue {
+    display: block;
+  }
+
+  .nav-bar .nav-bar-box .nav-button {
+    display: block;
+  }
+  .authors-cards .author-card {
+    flex: 1;
+  }
+  .box .right-sec {
+    flex: 1.2;
+  }
+  .box .right-sec h3 span {
+    display: block;
+  }
+  .footer-foot {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
